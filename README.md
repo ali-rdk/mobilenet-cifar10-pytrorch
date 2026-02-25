@@ -59,5 +59,4 @@ The model is trained and evaluated using cross-entropy loss and top-1 accuracy m
   - Paper: https://arxiv.org/abs/1709.01507
 
 - **MobileNetV3**: Howard et al., "Searching for MobileNetV3" (2019) - Efficient architecture with depthwise separable convolutions
-  - Paper: https://arxiv.org/abs/1905.02175
-
+  - Paper: https://arxiv.org/abs/1905.02244
